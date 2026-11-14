@@ -9,13 +9,13 @@ import (
 )
 
 type Quote struct {
-	SecurityID    int64              `json:"security_id"`
+	SecurityID    int64              `json:"securityId"`
 	Price         pgtype.Numeric     `json:"price"`
-	ChangeAmount  pgtype.Numeric     `json:"change_amount"`
-	ChangePercent pgtype.Numeric     `json:"change_percent"`
-	QuoteTime     pgtype.Timestamptz `json:"quote_time"`
-	CreatedAt     pgtype.Timestamptz `json:"created_at"`
-	UpdatedAt     pgtype.Timestamptz `json:"updated_at"`
+	ChangeAmount  pgtype.Numeric     `json:"changeAmount"`
+	ChangePercent pgtype.Numeric     `json:"changePercent"`
+	QuoteTime     pgtype.Timestamptz `json:"quoteTime"`
+	CreatedAt     pgtype.Timestamptz `json:"createdAt"`
+	UpdatedAt     pgtype.Timestamptz `json:"updatedAt"`
 }
 
 type Security struct {
@@ -23,6 +23,6 @@ type Security struct {
 	Market    string             `json:"market"`
 	Symbol    string             `json:"symbol"`
 	Name      string             `json:"name"`
-	CreatedAt pgtype.Timestamptz `json:"created_at"`
-	UpdatedAt pgtype.Timestamptz `json:"updated_at"`
+	CreatedAt pgtype.Timestamptz `json:"createdAt"`
+	UpdatedAt pgtype.Timestamptz `json:"updatedAt"`
 }
